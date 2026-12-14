@@ -1,0 +1,8 @@
+{
+  "name": "AI AUTO VIDEO COMMERCE STUDIO",
+  "short_name": "AI Commerce",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fc",
+  "theme_color": "#f7f8fc"
+}
